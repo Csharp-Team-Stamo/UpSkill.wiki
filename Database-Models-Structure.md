@@ -7,9 +7,13 @@ Users:
 2. CompanyEmployee (sugg. Student)
 3. Coach ???
 
-BaseModel<string>
+UpSkillRole : IdentityRole
+- 
+
+User : IdentityUser<string>
 - FistName
 - LastName
+- 
 
 Category : BaseModel<int>
 - Name
