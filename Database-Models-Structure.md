@@ -48,7 +48,7 @@ LiveSession : BaseModel<string>
 - decimal Price
 
 Invoice : BaseModel<string>
-- 
+- Due date
 
 Manager : Base<string>
 string CompanyName
